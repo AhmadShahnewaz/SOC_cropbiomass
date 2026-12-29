@@ -157,7 +157,3 @@ In the sensitivity analysis, `k1` has the strongest correlation with SOC early o
 ## Author
 
 [Ahmad Shahnewaz](https://github.com/AhmadShahnewaz)
-
-## License
-
-This repository does not currently include a license.
