@@ -145,14 +145,7 @@ Values are in g m⁻² as the model calculates them; see the note on carbon conv
 
 In the sensitivity analysis, `k1` has the strongest correlation with SOC early on (−0.89 in year 2). By year 9, `h` dominates (0.91) and `k2` remains weak (−0.13).
 
-## Known limitations
 
-- **Year 10 is missing, and 2001 is unused.** `function_SOC()` reads its input from index 2, so the first year of biomass is skipped and the last SOC value is `NA`. Using `IB[i - 1]` instead of `IB[i]` would fix both.
-- **Stover and root SOC use the parameters for total biomass.** In `3_function_SOC.R` the function overwrites its `h`, `k1` and `k2` arguments with 0.2, 0.8 and 0.05, so the separate values passed for stover and roots have no effect. Script 5 is affected too. Script 4 defines its own version without this problem.
-- **Biomass is not converted to carbon.** SOC is labelled g C m⁻², but biomass enters the soil model without a carbon fraction.
-- **All biomass enters the soil in the "total" case**, including grain that would normally be harvested.
-- **Warming affects only the crop.** Decay rates stay the same in the +2 °C scenario.
-- **Yearly biomass plots are not saved.** Script 2 opens each `biomass_plot_<year>.png` after drawing the plot, so no file is written.
 
 ## Author
 
